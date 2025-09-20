@@ -1,0 +1,32 @@
+{
+    "India": {
+        "plastic": "🟦 Blue Bin",
+        "metal": "🟦 Blue Bin ",
+        "glass": "🟦 Blue Bin "
+    },
+    "Germany": {
+        "plastic": "🟨 Yellow Bin",
+        "metal": "🟨 Yellow Bin",
+        "glass": "🟩 Glass Containers"
+    },
+    "USA": {
+        "plastic": "🟦 Blue Bin",
+        "metal": "🟦 Blue Bin",
+        "glass": "🟦 Blue Bin"
+    },
+    "Australia": {
+        "plastic": "🟨 Yellow Bin",
+        "metal": "🟨 Yellow Bin",
+        "glass": "🟨 Yellow Bin"
+    },
+    "UK": {
+        "plastic": "🟨/⚫ Varies by council ",
+        "metal": "🟨/⚫ Varies by council ",
+        "glass": "🟨/⚫ Varies by council "
+    },
+    "Japan": {
+        "plastic": "🗑️ Special Collection ",
+        "metal": "🔵 Non-burnable Waste bags ",
+        "glass": "🔵 Non-burnable Waste bags"
+    }
+}
